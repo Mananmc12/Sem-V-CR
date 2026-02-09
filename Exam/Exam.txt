@@ -1,0 +1,43 @@
+"""One-Hour Practical Task: Shift Cipher with Enrollment Number
+
+Subtask 1 (2 Marks)
+- Accept input from the user:
+  Entered Enrollment Number: <enroll_number>
+  Entered Full Name: <full_name>
+- Extract the last digit of the enrollment number. This digit will be used as the shift value for encryption.
+  Shift Value (from enrollment number): <digit>
+
+Subtask 2 (2 Marks)
+- Encrypt the Enrollment Number using the Shift Cipher (last digit shift value).
+- Print:
+  Encrypted Enrollment Number: <cipher_enroll>
+
+Subtask 3 (2 Marks)
+- Encrypt the Full Name using the same Shift Cipher.
+- Print:
+  Encrypted Full Name: <cipher_name>
+
+Subtask 4 (2 Marks)
+- Decrypt both ciphertexts back using the same shift value.
+- Print:
+  Decrypted Enrollment Number: <original_enroll>
+  Decrypted Full Name: <original_name>
+
+Subtask 5 (2 Marks)
+- Perform a brute-force attack on the encrypted Full Name.
+- Attempt all possible shifts from 1–25 and display intermediate outputs:
+  Brute-Force Attempts:
+  Shift=1 -> ...
+  Shift=2 -> ...
+  ...
+  Shift=25 -> ...
+
+✅ Total = 10 Marks (5 subtasks × 2 marks each)
+
+----------------------
+Exam Rules
+----------------------
+- Total Marks: 10 (5 subtasks × 2 marks each).
+- No AI tools (ChatGPT, Copilot, etc.) are allowed during the exam.
+- You must memorize essential syntax (commands, loops, string operations, etc.) — no external help will be provided.
+- The question is based on a simple real-life scenario, but you must build it fully during the exam."""
